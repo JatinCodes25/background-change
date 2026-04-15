@@ -1,0 +1,57 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+.container{
+    width: 100%;
+    height: 100vh;
+    background: #f1f1f1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.img-box{
+    width: 80%;
+    max-width: 900px;
+    position: relative;
+    line-height: 0;
+}
+
+.back-img{
+    width: 100%;
+}
+
+.img-wrap{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 50%; /* Initial visible width */
+    height: 100%;
+    overflow: hidden;
+}
+
+#originalImg{
+    /* Width is set via JavaScript to maintain aspect ratio */
+}
+
+#line{
+    width: 2px;
+    height: 100%;
+    background: #fff;
+    position: absolute;
+    top: 0;
+    left: 50%; /* Initial position */
+    cursor: ew-resize;
+}
+
+.arrow{
+    width: 40px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
